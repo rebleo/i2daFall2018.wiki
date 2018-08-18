@@ -1,1 +1,1 @@
-Welcome to the i2daFall2018 wiki!
+Welcome to the Intro to Digital Animation Fall 2018 wiki!
