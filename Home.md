@@ -4,7 +4,7 @@
 
 
 ### 
-Post a link to your self portrait. 
+Post a link to the main page of your blog. 
 
 * Caridad
 
