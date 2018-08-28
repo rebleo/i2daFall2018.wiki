@@ -20,7 +20,7 @@ Post a link to the main page of your blog.
 
 * Gregory
 
-* <h1> Faith </h1>
+* Faith
 
 * Nathaniel
 
