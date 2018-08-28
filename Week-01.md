@@ -18,7 +18,7 @@ here are a few senteces about timing. and i think they relate to this one sequen
 
 * Gregory
 
-* Faith - [My blog] (https://medium.com/@faithmayan)
+* Faith - 
 
 * Nathaniel
 
