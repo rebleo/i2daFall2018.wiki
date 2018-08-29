@@ -39,4 +39,4 @@ Post a link to the main page of your blog.
 
 * Christina
 
-* Ronaldo
+* Ronaldo - [Blog - RonnieAV](https://ronnieav.wordpress.com/)
