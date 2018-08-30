@@ -5,7 +5,7 @@ Wordpress is acting wonky at the moment but I wanted to post a link to the [clas
 ##### Assignment 1: 12 Principles of Animation Response
 * Professor Leopold - [My Great Blog Post](http://oldobjectsnewideas.com/_reading/Disney12Principles.pdf)
 * Rebecca - [daria](http://www.mtv.com/episodes/z6hbif/daria-esteemsters-season-1-ep-101)
-here are a few senteces about timing. and i think they relate to this one sequence blah blabhalbhab. 
+here are a few sentences about timing and i think they relate to this one sequence etc etc. 
 
 * Caridad
 
