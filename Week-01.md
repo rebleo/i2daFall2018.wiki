@@ -36,4 +36,4 @@ here are a few senteces about timing. and i think they relate to this one sequen
 
 * Christina
 
-* Ronaldo
+* Ronaldo - [Week 01 Response](https://ronnieav.wordpress.com/2018/08/28/week01/)
