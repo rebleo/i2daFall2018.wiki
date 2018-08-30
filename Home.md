@@ -9,7 +9,7 @@ Post a link to the main page of your blog.
 
 * Caridad
 
-* Karla - [Karla](https://arts193.art.blog)
+* Karla - [Karla's blog](https://arts193.art.blog)
 
 * Mal
 
