@@ -13,7 +13,7 @@ here are a few sentences about timing and i think they relate to this one sequen
 
 * Mal
 
-* Krystal
+* Krystal - [Assignment 1](https://krystalkreations339590994.wordpress.com/assignments/)
 
 * Tamille
 
