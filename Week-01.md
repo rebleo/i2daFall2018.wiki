@@ -17,7 +17,7 @@ here are a few sentences about timing and i think they relate to this one sequen
 
 * Tamille
 
-* Nava
+* Nava - [Assignment 1](https://somethingoldsomethingnew2.wordpress.com/2018/09/02/animation-principle-1-squash-and-stretch/)
 
 * Gregory
 
