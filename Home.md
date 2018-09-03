@@ -37,6 +37,6 @@ Post a link to the main page of your blog.
 
 * Nicholas
 
-* Christina
+* Christina - [Chrissy's Blog](https://overthinkerunderdog.wordpress.com/) 
 
 * Ronaldo - [RonnieAV](https://ronnieav.wordpress.com/)
