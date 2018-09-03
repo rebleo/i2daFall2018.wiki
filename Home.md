@@ -29,7 +29,7 @@ Post a link to the main page of your blog.
 
 * Seung
 
-* Munesh
+* Munesh - [My Blog] (https://wp.me/padkrD-a)
 
 * Gabriel
 
