@@ -29,7 +29,7 @@ here are a few sentences about timing and i think they relate to this one sequen
 
 * Seung
 
-* Munesh
+* Munesh - [Assignment 1](https://wp.me/padkrD-a)
 
 * Gabriel
 
