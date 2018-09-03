@@ -21,7 +21,7 @@ Post a link to the main page of your blog.
 
 * Gregory
 
-* Faith
+* Faith - [Faith's Blog](https://medium.com/@faithmayan)
 
 * Nathaniel
 
