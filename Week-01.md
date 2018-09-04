@@ -21,7 +21,7 @@ here are a few sentences about timing and i think they relate to this one sequen
 
 * Gregory
 
-* Faith - 
+* Faith - [Assignment 1](https://medium.com/@faithmayan/week1-500ed291e02b)
 
 * Nathaniel
 
