@@ -11,7 +11,7 @@ Post a link to the main page of your blog.
 
 * Karla - [Karla's blog](https://arts193.art.blog)
 
-* Mai - https://whydoesmaihaveablog.wordpress.com/
+* Mai - [Mai's Blog](https://whydoesmaihaveablog.wordpress.com/)
 
 * Krystal - [Krystal Kreations](https://krystalkreations339590994.wordpress.com)
 
