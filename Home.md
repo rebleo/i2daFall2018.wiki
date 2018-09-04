@@ -19,7 +19,7 @@ Post a link to the main page of your blog.
 
 * Nava - [Something Old Something New](https://somethingoldsomethingnew2.wordpress.com)
 
-* Gregory
+* Gregory - [Greg's Blog] (https://gregorykarats.wordpress.com/2018/09/04/post-1-favorite-scene/)
 
 * Faith - [Faith's Blog](https://medium.com/@faithmayan)
 
