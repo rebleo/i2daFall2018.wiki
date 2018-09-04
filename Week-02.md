@@ -5,8 +5,8 @@
 * Group 2
 * etc
 
-Group 1 - Alana, Kenny, Catherine [Class Gif](http://i50.photobucket.com/albums/f350/kseo94/classgifproj_zpsrrgqw2qq.gif)
+* Group 1 - Alana, Kenny, Catherine [Class Gif](http://i50.photobucket.com/albums/f350/kseo94/classgifproj_zpsrrgqw2qq.gif)
 
 * Group 4 - Nava, Gabriel, Caridad - [Stop Motion](https://somethingoldsomethingnew2.wordpress.com/2018/09/04/class-stop-motion/)
 
-Group 6 - Ronaldo Villeda, Mai Dror - [GIF](https://ronnieav.wordpress.com/2018/09/04/project-gif/)
+* Group 6 - Ronaldo Villeda, Mai Dror - [GIF](https://ronnieav.wordpress.com/2018/09/04/project-gif/)
