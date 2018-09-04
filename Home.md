@@ -27,7 +27,7 @@ Post a link to the main page of your blog.
 
 * Marilyn - [My Blog](https://velvetburn64.wordpress.com)
 
-* Seung - [Blog](https://wordpress.com/post/seokenny04.wordpress.com)
+* Seung - [Blog](https://seokenny04.wordpress.com) (edited: put wrong link before)
 
 * Munesh - [My Blog](https://introtodigitalanimination.wordpress.com)
 
