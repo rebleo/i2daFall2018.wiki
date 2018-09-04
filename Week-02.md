@@ -5,4 +5,4 @@
 * Group 2
 * etc
 
-Group 1 - Alana, Kenny, Catherine 
+Group 1 - Alana, Kenny, Catherine ![](http://i50.photobucket.com/albums/f350/kseo94/classgifproj_zpsrrgqw2qq.gif)
