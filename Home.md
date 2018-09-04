@@ -31,7 +31,7 @@ Post a link to the main page of your blog.
 
 * Munesh - [My Blog](https://introtodigitalanimination.wordpress.com)
 
-* Gabriel
+* Gabriel - [My Blog](https://gabrielsibrian.wordpress.com/)
 
 * Alana https://wp.me/padkt7-9 (Having trouble with Github and Wordpress so hope this works) https://www.youtube.com/watch?v=1bZ5JaPSGSA (This is the video)
 
