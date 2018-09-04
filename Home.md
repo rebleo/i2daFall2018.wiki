@@ -21,6 +21,8 @@ Post a link to the main page of your blog.
 
 * Gregory - [Greg's Blog](https://gregorykarats.wordpress.com/2018/09/04/post-1-favorite-scene/)
 
+* Catherine - 
+
 * Faith - [Faith's Blog](https://medium.com/@faithmayan)
 
 * Nathaniel
