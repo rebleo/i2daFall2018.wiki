@@ -9,7 +9,7 @@ here are a few sentences about timing and i think they relate to this one sequen
 
 * Caridad
 
-* Karla
+* Karla - [Karla's blog](https://arts193.art.blog)
 
 * Mai - [Assignment 1](https://whydoesmaihaveablog.wordpress.com/2018/09/04/assignment-1-12-principles-of-design/)
 
