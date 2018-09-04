@@ -7,7 +7,7 @@ Wordpress is acting wonky at the moment but I wanted to post a link to the [clas
 * Rebecca - [daria](http://www.mtv.com/episodes/z6hbif/daria-esteemsters-season-1-ep-101)
 here are a few sentences about timing and i think they relate to this one sequence etc etc. 
 
-* Caridad
+* Caridad - [Caridad's blog](https://caridadcano.wordpress.com)
 
 * Karla - [Karla's blog](https://arts193.art.blog)
 
