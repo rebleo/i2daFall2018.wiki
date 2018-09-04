@@ -25,7 +25,7 @@ Post a link to the main page of your blog.
 
 * Nathaniel
 
-* Marilyn
+* Marilyn - [My Blog](https://velvetburn64.wordpress.com)
 
 * Seung - [Blog](https://wordpress.com/post/seokenny04.wordpress.com)
 
