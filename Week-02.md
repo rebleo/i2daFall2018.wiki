@@ -8,3 +8,5 @@
 * Group 4 - Nava, Gabriel, Caridad - [Stop Motion](https://somethingoldsomethingnew2.wordpress.com/2018/09/04/class-stop-motion/)
 
 * Group 6 - Ronaldo Villeda, Mai Dror - [GIF](https://ronnieav.wordpress.com/2018/09/04/project-gif/)
+
+* Group 7- Nick Torre, Nathaniel Romain- [GIF] (https://ntorre315.wordpress.com)
