@@ -25,7 +25,7 @@ here are a few sentences about timing and i think they relate to this one sequen
 
 * Nathaniel
 
-* Marilyn
+* Marilyn - [Assignment 1](https://velvetburn64.wordpress.com/2018/09/04/assignment-1-12-principles-of-animation/#respond)
 
 * Seung - [Assignment 1](https://wordpress.com/post/seokenny04.wordpress.com/16)
 
