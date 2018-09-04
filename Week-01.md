@@ -33,8 +33,7 @@ here are a few sentences about timing and i think they relate to this one sequen
 
 * Gabriel
 
-* Alana
-
+* Alana Assignment 1: (https://act18396309502.wordpress.com/2018/09/02/bao/) video: https://www.youtube.com/watch?v=sdbHXKlpPAM
 * Nicholas
 
 * Christina
