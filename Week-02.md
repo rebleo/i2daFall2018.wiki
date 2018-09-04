@@ -5,4 +5,4 @@
 * Group 2
 * etc
 
-Group 1 - Alana, Kenny, Catherine [Imgur](https://i.imgur.com/rwv4NFT.gifv)
+Group 1 - Alana, Kenny, Catherine 
