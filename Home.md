@@ -7,7 +7,7 @@
 Post a link to the main page of your blog. 
 * Professor Leopold - [Intro 2 Digital Animation](http://introanimation.oldobjectsnewideas.com)
 
-* Caridad
+* Caridad- [Caridad's blog](https://caridadcano.wordpress.com)
 
 * Karla - [Karla's blog](https://arts193.art.blog)
 
