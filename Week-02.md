@@ -5,4 +5,4 @@
 * Group 2
 * etc
 
-Group 1 - Alana, Kenny, Catherine ![Class Gif](https://imgur.com/a/QjD9Nq8)
+Group 1 - Alana, Kenny, Catherine ![](https://imgur.com/a/QjD9Nq8)
