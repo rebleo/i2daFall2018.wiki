@@ -15,7 +15,7 @@ here are a few sentences about timing and i think they relate to this one sequen
 
 * Krystal - [Assignment 1](https://krystalkreations339590994.wordpress.com/assignments/)
 
-* Tamille
+* Tamille | [Assignment 1] (tamillecgerson.wordpress.com/2018/09/04/assignment-1/)
 
 * Nava - [Assignment 1](https://somethingoldsomethingnew2.wordpress.com/2018/09/02/animation-principle-1-squash-and-stretch/)
 
