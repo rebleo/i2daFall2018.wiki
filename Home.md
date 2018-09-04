@@ -5,7 +5,7 @@
 
 ### 
 Post a link to the main page of your blog. 
-* Professor Leopold - [Old Objects New Ideas](http://introanimation.oldobjectsnewideas.com)
+* Professor Leopold - [Intro 2 Digital Animation](http://introanimation.oldobjectsnewideas.com)
 
 * Caridad
 
