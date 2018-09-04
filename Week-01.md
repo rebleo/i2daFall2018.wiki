@@ -27,7 +27,7 @@ here are a few sentences about timing and i think they relate to this one sequen
 
 * Marilyn
 
-* Seung
+* Seung - [Assignment 1](https://wordpress.com/post/seokenny04.wordpress.com/16)
 
 * Munesh - [Assignment 1](https://wp.me/padkrD-a)
 
