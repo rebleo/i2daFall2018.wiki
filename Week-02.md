@@ -5,3 +5,4 @@
 * Group 2
 * etc
 
+Group 1 - Alana, Kenny, Catherine ![Class Gif](file:///Users/atanzi100/Desktop/temp/ClassProject.gif)
