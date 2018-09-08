@@ -23,7 +23,7 @@ here are a few sentences about timing and i think they relate to this one sequen
 
 * Faith - [Assignment 1](https://medium.com/@faithmayan/week1-500ed291e02b)
 
-* Nathaniel
+* Nathaniel - [nate's Assignment 1](https://wordpress.com/view/nathanielromain.wordpress.com)
 
 * Marilyn - [Assignment 1](https://velvetburn64.wordpress.com/2018/09/04/assignment-1-12-principles-of-animation/#respond)
 
