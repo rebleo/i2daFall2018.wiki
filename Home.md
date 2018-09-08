@@ -25,7 +25,7 @@ Post a link to the main page of your blog.
 
 * Faith - [Faith's Blog](https://medium.com/@faithmayan)
 
-* Nathaniel
+* Nathaniel - [Nate's Blog](https://wordpress.com/view/nathanielromain.wordpress.com)
 
 * Marilyn - [My Blog](https://velvetburn64.wordpress.com)
 
