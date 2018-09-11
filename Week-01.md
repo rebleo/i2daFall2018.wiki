@@ -36,6 +36,6 @@ here are a few sentences about timing and i think they relate to this one sequen
 * Alana Assignment 1: (https://act18396309502.wordpress.com/2018/09/02/bao/) video: https://www.youtube.com/watch?v=D2sb4cmDwCY
 * Nicholas
 
-* Christina
+* Christina - [Assignment 1](https://overthinkerunderdog.wordpress.com/2018/09/03/the-principles-of-animation/)
 
 * Ronaldo - [Week 01 Response](https://ronnieav.wordpress.com/2018/08/28/week01/)
