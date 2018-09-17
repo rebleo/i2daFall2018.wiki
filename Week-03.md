@@ -3,4 +3,4 @@
 ##### Project 1 - Gif Animation Critique
 * Name 1 
 * Name 2
-Krystal (Gif Link)[https://krystalkreations339590994.wordpress.com/2018/08/28/assignment2/]
+Krystal [Gif Link](https://krystalkreations339590994.wordpress.com/2018/08/28/assignment2/)
