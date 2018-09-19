@@ -5,3 +5,4 @@
 * Name 2
 
 Krystal [Gif Link](https://krystalkreations339590994.wordpress.com/2018/08/28/assignment2/)
+Alana (Gif) (file:///C:/Users/ArtisanCo/Desktop/images/AlanaTanziGIF.gif)
