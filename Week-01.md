@@ -19,6 +19,8 @@ here are a few sentences about timing and i think they relate to this one sequen
 
 * Nava - [Assignment 1](https://somethingoldsomethingnew2.wordpress.com/2018/09/02/animation-principle-1-squash-and-stretch/)
 
+* Catherine Karathanasis [Favorite Animated Scene](https://medium.com/@neraida38/favorite-animated-scene-fec9f2ef9871)
+
 * Gregory
 
 * Faith - [Assignment 1](https://medium.com/@faithmayan/week1-500ed291e02b)
