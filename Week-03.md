@@ -4,6 +4,8 @@
 * Name 1 
 * Name 2
 
+Catherine Karathanasis [My GIF](https://medium.com/@neraida38/animated-gif-33bacfedad11)
+
 Krystal [Gif Link](https://krystalkreations339590994.wordpress.com/2018/08/28/assignment2/)
 
 Alana (Gif) (https:file:///C:/Users/ArtisanCo/Desktop/images/AlanaTanziGIF.gif)
