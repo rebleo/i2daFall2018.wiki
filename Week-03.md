@@ -21,3 +21,5 @@ Nick Torre [Gif](https://ntorre315.wordpress.com/2018/09/24/assignment-gif/)
 Christina [My GIF](https://overthinkerunderdog.wordpress.com/2018/09/25/my-gif/)
 
 Gabriel [gif](https://wordpress.com/view/gabrielsibrian.wordpress.com)
+
+Caridad [gif](https://caridadcano.wordpress.com/2018/09/25/animated-gif-9-25/)
