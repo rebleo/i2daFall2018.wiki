@@ -10,7 +10,7 @@ Gregory [My GIF](https://gregorykarats.files.wordpress.com/2018/09/phoenixgif.gi
 
 Krystal [Gif Link](https://krystalkreations339590994.wordpress.com/2018/08/28/assignment2/)
 
-Alana (Gif) (file:///Volumes/ACT/ALANAGIF.gif)
+Alana (Gif) (https://i.imgur.com/uFq3Kmh.gifv)
 
 Karla [Gif Link](https://arts193.art.blog)
 
