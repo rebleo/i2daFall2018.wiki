@@ -33,3 +33,5 @@ Ronaldo [GIF](https://ronnieav.wordpress.com/2018/09/25/animated-gif/)
 Marilyn [GIF](https://velvetburn64.wordpress.com/2018/09/25/gif-1/)
 
 Faith [My GIF](https://medium.com/@faithmayan/animated-gif-644a32f77577)
+
+Mai [GIF](https://whydoesmaihaveablog.wordpress.com/2018/09/25/gif-assignment/)
