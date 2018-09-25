@@ -21,7 +21,7 @@ here are a few sentences about timing and i think they relate to this one sequen
 
 * Catherine Karathanasis [Favorite Animated Scene](https://medium.com/@neraida38/favorite-animated-scene-fec9f2ef9871)
 
-* Gregory - [Favorite Animated Scene]([Favorite Animated Scene](https://medium.com/@neraida38/favorite-animated-scene-fec9f2ef9871))
+* Gregory - [Favorite Animated Scene](https://gregorykarats.wordpress.com/2018/09/04/post-1-favorite-scene/)
 
 * Faith - [Assignment 1](https://medium.com/@faithmayan/week1-500ed291e02b)
 
