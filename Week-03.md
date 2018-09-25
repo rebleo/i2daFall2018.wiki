@@ -16,7 +16,7 @@ Karla [Gif Link](https://arts193.art.blog)
 
 Munesh [My GIF](https://introtodigitalanimination.wordpress.com/2018/09/24/my-gif/)
 
-Tamille [Gif] (https://tamillecgerson.wordpress.com/2018/09/25/gif/)
+Tamille [Gif](https://tamillecgerson.wordpress.com/2018/09/25/gif/)
 
 Kenny (Seung) [Gif](https://seokenny04.wordpress.com/2018/09/24/project-1-animated-gif/)
 
