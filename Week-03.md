@@ -6,7 +6,7 @@
 
 Catherine Karathanasis [My GIF](https://medium.com/@neraida38/animated-gif-33bacfedad11)
 
-Gregory [My GIF](https://gregorykarats.wordpress.com)
+Gregory [My GIF](https://gregorykarats.files.wordpress.com/2018/09/phoenixgif.gif?w=605)
 
 Krystal [Gif Link](https://krystalkreations339590994.wordpress.com/2018/08/28/assignment2/)
 
