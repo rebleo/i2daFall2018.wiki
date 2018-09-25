@@ -17,3 +17,5 @@ Munesh [My GIF](https://introtodigitalanimination.wordpress.com/2018/09/24/my-gi
 Kenny (Seung) [Gif](https://seokenny04.wordpress.com/2018/09/24/project-1-animated-gif/)
 
 Nick Torre [Gif](https://ntorre315.wordpress.com/2018/09/24/assignment-gif/)
+
+Christina [My GIF](https://overthinkerunderdog.wordpress.com/2018/09/25/my-gif/)
