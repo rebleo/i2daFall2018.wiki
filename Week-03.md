@@ -34,5 +34,5 @@ Faith [My GIF](https://medium.com/@faithmayan/animated-gif-644a32f77577)
 
 Mai [GIF](https://whydoesmaihaveablog.wordpress.com/2018/09/25/gif-assignment/)
 
-Nathaniel [GIF](https://wordpress.com/post/nathanielromain.wordpress.com/17)
+Nathaniel [GIF](https://nathanielromain.wordpress.com/2018/09/30/assignment-3/)
 
