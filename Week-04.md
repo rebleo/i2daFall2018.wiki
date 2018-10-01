@@ -12,3 +12,5 @@ Alana [Response](https://act18396309502.wordpress.com/2018/09/29/making-of-night
 Nava [Response](https://somethingoldsomethingnew2.wordpress.com/2018/09/30/nightmare-before-christmas-response/)
 
 Caridad [Response](https://caridadcano.wordpress.com/2018/10/01/the-making-of-the-nightmare-before-christmas/)
+
+Gabriel [Response](https://gabrielsibrian.wordpress.com/2018/10/01/nightmare-before-christmas/)
