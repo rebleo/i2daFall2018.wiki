@@ -10,3 +10,5 @@ Krystal [Response](https://krystalkreations339590994.wordpress.com/assignment-3/
 Alana [Response](https://act18396309502.wordpress.com/2018/09/29/making-of-nightmare-before-christmas/)
 
 Nava [Response](https://somethingoldsomethingnew2.wordpress.com/2018/09/30/nightmare-before-christmas-response/)
+
+Caridad [Response](https://caridadcano.wordpress.com/2018/10/01/the-making-of-the-nightmare-before-christmas/)
