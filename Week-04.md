@@ -16,3 +16,5 @@ Kenny (Seung) [Response](https://seokenny04.wordpress.com/2018/10/01/the-making-
 Caridad [Response](https://caridadcano.wordpress.com/2018/10/01/the-making-of-the-nightmare-before-christmas/)
 
 Gabriel [Response](https://gabrielsibrian.wordpress.com/2018/10/01/nightmare-before-christmas/)
+
+Karla- [Response](https://arts193.art.blog/2018/10/02/my-making-of-the-nightmare-before-christmas-response/)
