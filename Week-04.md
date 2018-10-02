@@ -1,4 +1,5 @@
 #### Week 4 - October 02
+#### In Class:
 **Stop Motion Pitch**
 The 12 Principles Presentation: Squash + Stretch and Anticipation - Catherine + Ronaldo
 Demo: How to Stop Motion w/ Onion Skinning
