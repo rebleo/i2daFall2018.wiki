@@ -1,6 +1,6 @@
 #### Week 6 - October 16
 #### In Class:
-**Stop Motion Critique**
+* **Stop Motion Critique**
 * Shapes in Motion Screening
 
 #### Assignment:
