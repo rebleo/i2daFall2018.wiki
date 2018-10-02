@@ -1,7 +1,22 @@
 #### Week 4 - October 02
-Reading/Watching Response: The Making of the Nightmare Before Christmas 
+**Stop Motion Pitch**
+The 12 Principles Presentation: Squash + Stretch and Anticipation - Catherine + Ronaldo
+Demo: How to Stop Motion w/ Onion Skinning
+Intro to Video Editing w/ Adobe Premiere
 
+**Exercise:**
+1) In groups of two or three, pitch and workshop your stop motion project ideas. 
+2) Download the Stop Motion App and start doing tests shoots. 
 
+**Assignment:**
+* **Read**: Understanding Comics Chapters 7-9
+* [Share](https://github.com/rebleo/i2daFall2018/wiki/Week-05" target="_blank" rel="noopener)Share: Post a favorite image of a frame or page from Understanding Comics. Please take your photo into Photoshop and adjust before posting it on the wiki. 
+[Resize it](https://encrypted.google.com/search?hl=en&amp;q=how%20to%20resize%20an%20image%20in%20photoshop"), [clean up the color](https://helpx.adobe.com/photoshop/using/adjusting-color-tone-cs6.html)
+* **Do**: Create a detailed Storyboard for your stop motion project. It must be physical – at least 12 frames and drawn or collaged on cards 5 x 7 inches or larger. Think about your characters actions as well as how you will set up your shots. 
+
+And Start animating your project. Bring materials to animate or video footage to edit next class.
+
+##### Reading/Watching Response: The Making of the Nightmare Before Christmas 
 Krystal [Response](https://krystalkreations339590994.wordpress.com/assignment-3/)
 
 Alana [Response](https://act18396309502.wordpress.com/2018/09/29/making-of-nightmare-before-christmas/)
