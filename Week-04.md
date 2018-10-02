@@ -16,6 +16,8 @@ Intro to Video Editing w/ Adobe Premiere
 
 And Start animating your project. Bring materials to animate or video footage to edit next class.
 
+***
+
 ##### Reading/Watching Response: The Making of the Nightmare Before Christmas 
 Krystal [Response](https://krystalkreations339590994.wordpress.com/assignment-3/)
 
