@@ -26,3 +26,5 @@ Munesh - [Response](https://introtodigitalanimination.wordpress.com/2018/10/02/t
 Marilyn - [Response](https://velvetburn64.wordpress.com/2018/10/02/the-making-of-the-nightmare-before-christmas/)
 
 Ronaldo - [Response](https://ronnieav.wordpress.com/2018/10/02/nightmare-before-christmas-response/)
+
+Christina- [Response](https://overthinkerunderdog.wordpress.com/2018/10/02/my-responce/)
