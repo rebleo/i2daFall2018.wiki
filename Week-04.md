@@ -24,3 +24,5 @@ Faith's [Response](https://medium.com/@faithmayan/the-making-of-the-nightmare-be
 Munesh - [Response](https://introtodigitalanimination.wordpress.com/2018/10/02/the-nightmare-before-christmas/)
 
 Marilyn - [Response](https://velvetburn64.wordpress.com/2018/10/02/the-making-of-the-nightmare-before-christmas/)
+
+Ronaldo - [Response](https://ronnieav.wordpress.com/2018/10/02/nightmare-before-christmas-response/)
