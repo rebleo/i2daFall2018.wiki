@@ -5,6 +5,8 @@
 * Demo: How to Stop Motion w/ Onion Skinning
 * Intro to Video Editing w/ Adobe Premiere
 
+[** Class Notes](http://oldobjectsnewideas.com/ida/fall2018/week4.pdf)
+
 **Exercise:**
 1) In groups of two or three, pitch and workshop your stop motion project ideas. 
 2) Download the Stop Motion App and start doing tests shoots. 
