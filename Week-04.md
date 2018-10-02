@@ -18,3 +18,5 @@ Caridad [Response](https://caridadcano.wordpress.com/2018/10/01/the-making-of-th
 Gabriel [Response](https://gabrielsibrian.wordpress.com/2018/10/01/nightmare-before-christmas/)
 
 Karla- [Response](https://arts193.art.blog/2018/10/02/my-making-of-the-nightmare-before-christmas-response/)
+
+Faith's [Response](https://medium.com/@faithmayan/the-making-of-the-nightmare-before-christmas-dedc2620faf1)
