@@ -11,7 +11,7 @@ Intro to Video Editing w/ Adobe Premiere
 
 **Assignment:**
 * **Read**: Understanding Comics Chapters 7-9
-* [Share](https://github.com/rebleo/i2daFall2018/wiki/Week-05" target="_blank" rel="noopener)Share: Post a favorite image of a frame or page from Understanding Comics. Please take your photo into Photoshop and adjust before posting it on the wiki. 
+* [Share](https://github.com/rebleo/i2daFall2018/wiki/Week-05): Post a favorite image of a frame or page from Understanding Comics. Please take your photo into Photoshop and adjust before posting it on the wiki. 
 [Resize it](https://encrypted.google.com/search?hl=en&amp;q=how%20to%20resize%20an%20image%20in%20photoshop"), [clean up the color](https://helpx.adobe.com/photoshop/using/adjusting-color-tone-cs6.html)
 * **Do**: Create a detailed Storyboard for your stop motion project. It must be physical – at least 12 frames and drawn or collaged on cards 5 x 7 inches or larger. Think about your characters actions as well as how you will set up your shots. 
 
