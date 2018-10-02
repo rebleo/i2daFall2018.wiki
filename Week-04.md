@@ -1,9 +1,9 @@
 #### Week 4 - October 02
 #### In Class:
 **Stop Motion Pitch**
-The 12 Principles Presentation: Squash + Stretch and Anticipation - Catherine + Ronaldo
-Demo: How to Stop Motion w/ Onion Skinning
-Intro to Video Editing w/ Adobe Premiere
+* The 12 Principles Presentation: Squash + Stretch and Anticipation - Catherine + Ronaldo
+* Demo: How to Stop Motion w/ Onion Skinning
+* Intro to Video Editing w/ Adobe Premiere
 
 **Exercise:**
 1) In groups of two or three, pitch and workshop your stop motion project ideas. 
