@@ -30,5 +30,3 @@ Ronaldo - [Response](https://ronnieav.wordpress.com/2018/10/02/nightmare-before-
 Christina- [Response](https://overthinkerunderdog.wordpress.com/2018/10/02/my-responce/)
 
 Nathaniel- [Response](https://nathanielromain.wordpress.com/2018/10/02/assignment-4/)
-
-Mai- [Response](https://whydoesmaihaveablog.wordpress.com/2018/10/02/making-of-the-nightmare-before-christmas/)
