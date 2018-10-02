@@ -22,3 +22,5 @@ Karla- [Response](https://arts193.art.blog/2018/10/02/my-making-of-the-nightmare
 Faith's [Response](https://medium.com/@faithmayan/the-making-of-the-nightmare-before-christmas-dedc2620faf1)
 
 Munesh - [Response](https://introtodigitalanimination.wordpress.com/2018/10/02/the-nightmare-before-christmas/)
+
+Marilyn - [Response](https://velvetburn64.wordpress.com/2018/10/02/the-making-of-the-nightmare-before-christmas/)
