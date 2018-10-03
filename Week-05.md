@@ -12,8 +12,7 @@
 * **Do**: Our second critique is next week! Finish your stop motion projects. Export the video as 1920 x 1080 + upload it to Vimeo. [Post a link on the wiki](https://github.com/rebleo/i2daFall2018/wiki/Week-06#project-2---stop-motion) to your project before 12am Tuesday October 16th.
 
 #### Understanding Comics Response:
-* Krystal Ebron [Understanding Comics Response](https://krystalkreations339590994.wordpress.com/
-assignment-4)
+* Krystal Ebron [Understanding Comics Response](https://krystalkreations339590994.wordpress.com/assignment-4)
 
 *
 *
