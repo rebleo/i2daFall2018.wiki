@@ -14,6 +14,7 @@
 #### Understanding Comics Response:
 * Krystal Ebron [Understanding Comics Response](https://krystalkreations339590994.wordpress.com/assignment-4)
 
-*Marilyn Saez [Understanding Comics Response](https://velvetburn64.wordpress.com/2018/10/08/understanding-comics-response/)
+* Marilyn Saez [Understanding Comics Response](https://velvetburn64.wordpress.com/2018/10/08/understanding-comics-response/)
+
 *
 *
