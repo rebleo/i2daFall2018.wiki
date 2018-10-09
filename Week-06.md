@@ -6,7 +6,7 @@
 
 #### Assignment:
 
-#### Project 2 - Stop Motion:
+#### Project 2 - Stop Motion Animation:
 *
 *
 *
