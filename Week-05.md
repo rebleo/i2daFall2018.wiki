@@ -21,3 +21,5 @@
 * Ronaldo - [Response](https://ronnieav.wordpress.com/2018/10/09/week-4-response/)
 
 * Nicholas- [Understanding Comics Response](https://ntorre315.wordpress.com/2018/10/09/response-understanding-comics/)
+
+Gabriel - [Response](https://gabrielsibrian.wordpress.com/2018/10/09/understanding-comics-response/)
