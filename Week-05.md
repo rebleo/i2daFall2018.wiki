@@ -31,3 +31,5 @@
 * Caridad - [Understanding Comics Response](https://caridadcano.wordpress.com/2018/10/09/understanding-comics-response/)
 
 * Tamille - [Understanding Comics](https://tamillecgerson.wordpress.com/2018/10/09/understanding-comics-favourite-post/)
+
+* Mai - [Understanding Comics Response](https://wordpress.com/post/whydoesmaihaveablog.wordpress.com/23)
