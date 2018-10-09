@@ -24,6 +24,8 @@
 
 * Gabriel - [Response](https://gabrielsibrian.wordpress.com/2018/10/09/understanding-comics-response/)
 
+* Catherine - [Understanding Comics Response ](https://medium.com/@neraida38/while-reading-chapters-7-9-in-mcclouds-understanding-comics-this-page-stud-out-the-most-to-me-64fe7ed96949)
+
 * Greg - [Understanding Comics Response](https://gregorykarats.wordpress.com/2018/10/09/understanding-comics/)
 
 * Caridad - [Understanding Comics Response](https://caridadcano.wordpress.com/2018/10/09/understanding-comics-response/)
