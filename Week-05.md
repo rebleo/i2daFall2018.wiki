@@ -24,4 +24,4 @@
 
 * Gabriel - [Response](https://gabrielsibrian.wordpress.com/2018/10/09/understanding-comics-response/)
 
-* Greg - [Understanding Comics Response] (https://gregorykarats.wordpress.com/2018/10/09/understanding-comics/)
+* Greg - [Understanding Comics Response](https://gregorykarats.wordpress.com/2018/10/09/understanding-comics/)
