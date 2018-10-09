@@ -19,3 +19,5 @@
 * Nava Gross [Understanding Comics Response](https://somethingoldsomethingnew2.wordpress.com/2018/10/08/understanding-comics-response/)
 
 * Ronaldo - [Response](https://ronnieav.wordpress.com/2018/10/09/week-4-response/)
+
+* Nicholas- [Understanding Comics Response](https://ntorre315.wordpress.com/2018/10/09/response-understanding-comics/)
