@@ -2,6 +2,7 @@
 ##### This is where you will be able to post links to your homework assignments and be able to see your classmates work. We'll need to learn a little mark down in order to post properly. 
 ###### Visit the [class website](http://introanimation.oldobjectsnewideas.com/)
 
+ [Understanding Comics pdf Entire Book](https://elearning.shisu.edu.cn/pluginfile.php/68463/mod_resource/content/0/Understanding%20Comics.pdf)
 
 ### 
 Post a link to the main page of your blog. 
