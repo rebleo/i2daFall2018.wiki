@@ -37,3 +37,4 @@
 * Christina - [Understanding Comics Response](https://overthinkerunderdog.wordpress.com/2018/10/10/understanding-comics/)
 
 * Munesh - [Understanding Comics Response](https://introtodigitalanimination.wordpress.com/2018/10/10/understanding-comics/)
+* Karla -  [Understanding Comics Response](https://arts193.art.blog/2018/10/10/understanding-comics-response/)
