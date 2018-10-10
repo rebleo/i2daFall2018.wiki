@@ -35,3 +35,5 @@
 * Mai - [Understanding Comics Response](https://wordpress.com/post/whydoesmaihaveablog.wordpress.com/23)
 
 * Christina - [Understanding Comics Response](https://overthinkerunderdog.wordpress.com/2018/10/10/understanding-comics/)
+
+* Munesh - [Understanding Comics Response](https://introtodigitalanimination.wordpress.com/2018/10/10/understanding-comics/)
