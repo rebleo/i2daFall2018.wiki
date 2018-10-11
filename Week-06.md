@@ -8,5 +8,5 @@
 
 #### Project 2 - Stop Motion Animation:
 *
-*  Krystal - [Stop Motion Video](https://vimeo.com/user90472466/review/294441242/d475b787b5)
+*  Krystal - [Stop Motion Video](https://vimeo.com/294441242)
 *
