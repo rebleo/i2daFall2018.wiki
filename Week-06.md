@@ -9,4 +9,4 @@
 #### Project 2 - Stop Motion Animation:
 *
 *  Krystal - [Stop Motion Video](https://vimeo.com/294441242)
-*
+*  Kenny (Seung) Seo - [Stop Motion : better quality but no sound](https://vimeo.com/295260045) [Stop Motion : bad quality but with sound](https://vimeo.com/295268579)
