@@ -6,7 +6,7 @@
 
 #### Assignment:
 * Read: Motion Graphics Intro + Chapter 1 
-*Watch: [The Little Island](https://www.youtube.com/watch?v=NXiC5PkT3Oo)- Richard Williams, 1958
+* Watch: [The Little Island](https://www.youtube.com/watch?v=NXiC5PkT3Oo)- Richard Williams, 1958
 Share: A screenshot YOU MADE from your favorite scene and a few sentences why. The idea is to look at the film as individual frames, so capture one like you would with a camera in life.
 
 #### Project 2 - Stop Motion Animation:
