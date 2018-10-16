@@ -47,3 +47,5 @@ Christina- [Response](https://overthinkerunderdog.wordpress.com/2018/10/02/my-re
 Nathaniel- [Response](https://nathanielromain.wordpress.com/2018/10/02/assignment-4/)
 
 Nicholas- [Response](https://ntorre315.wordpress.com/2018/10/02/making-of-the-nightmare-before-christmas/)
+
+Tamille- [Response](https://tamillecgerson.wordpress.com/2018/10/16/nightmare-before-christmas-response/)
