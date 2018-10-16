@@ -17,4 +17,4 @@ Share: A screenshot YOU MADE from your favorite scene and a few sentences why. T
 * Christina - [Stop Motion](https://vimeo.com/295288193)
 * Mai - [Stop Motion](https://vimeo.com/295295878)
 * Caridad - [Stop Motion](https://vimeo.com/295306839)
-* Greg - [Stop Motion](<iframe src="https://player.vimeo.com/video/295319127" width="640" height="360" frameborder="0" allowfullscreen></iframe>)
+* Greg - [Stop Motion](https://vimeo.com/295319127)
