@@ -14,3 +14,4 @@ Share: A screenshot YOU MADE from your favorite scene and a few sentences why. T
 *  Kenny (Seung) Seo - [Stop Motion : better quality but no sound](https://vimeo.com/295260045) 
                        [Stop Motion : bad quality but with sound](https://vimeo.com/295268579)
 * Ronaldo - [Stop Motion](https://vimeo.com/295273801)
+* Christina - [Stop Motion](overthinkerunderdog.wordpress.com/2018/10/16/stop-motion/)
