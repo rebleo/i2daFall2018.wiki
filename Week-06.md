@@ -22,4 +22,4 @@ Share: A screenshot YOU MADE from your favorite scene and a few sentences why. T
 * Nathaniel,Nick,Gabriel - [THE RACE](https://vimeo.com/295326183)
 * Faith - [Stop Motion](https://vimeo.com/295329233)
 * Tamille - [Stop Motion](https://vimeo.com/295352522)
-* Nava - [Stop Motion](https://vimeo.com/user69702648/review/295372595/93ab0ee07f)
+* Nava - [Stop Motion](https://vimeo.com/295372595)
