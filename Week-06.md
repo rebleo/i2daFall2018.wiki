@@ -4,6 +4,8 @@
 * 12 Principles: Faith + Gregory - 5.Follow Through + Overlapping Action and 6.Slow in + Slow Out
 * Shapes in Motion Screening
 
+[** Class Notes](http://oldobjectsnewideas.com/ida/fall2018/week6.pdf)
+
 #### Assignment:
 * Read: Motion Graphics Intro + Chapter 1 
 * Watch: [The Little Island](https://www.youtube.com/watch?v=NXiC5PkT3Oo)- Richard Williams, 1958
