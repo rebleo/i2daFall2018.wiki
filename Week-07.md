@@ -7,4 +7,5 @@
 
 #### Assignment:
 - Krystal [video response](https://krystalkreations339590994.wordpress.com/little-island-2)
-- Alana [Video response] (https://act18396309502.wordpress.com/2018/10/19/the-little-island/) 
+- Alana [Video response](https://act18396309502.wordpress.com/2018/10/19/the-little-island/)
+- Munesh [The Little Island](https://introtodigitalanimination.wordpress.com/2018/10/21/the-little-island/) 
