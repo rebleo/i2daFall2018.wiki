@@ -6,3 +6,5 @@ Week 08 - October 30
 
 #### Resources:
 * [Animating w/ Shape Layers](https://www.idearefinery.net/tutorials/animating-with-shape-layers-in-after-effects/)
+
+#### Assignment:
