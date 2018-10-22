@@ -10,6 +10,8 @@
 * Import as a composition in AE
 
 #### Resources:
+* [AE Keyboard Shortcuts](http://oldobjectsnewideas.com/ida/AE_keyboard.jpg)
+* [Getting Started w/ Terry White](https://www.youtube.com/watch?v=8LtY7qWWyAY" target="_blank" rel="noopener")
 * [After Effects Bouncing Ball Tutorial](https://www.idearefinery.net/tutorials/introduction-after-effects-part-2-the-ae-interface-3/)
 
 #### Assignment:
