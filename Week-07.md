@@ -1,8 +1,8 @@
 #### Week 07 - October 23
 
 #### In Class:
-* HW Discussion: The Little Island
 * 12 Principles: 7. Arcs and 8. Secondary Action - Nathaniel + Karla 
+* HW Discussion: The Little Island
 * Intro to Motion Graphics
 * Intro to After Effects
 
