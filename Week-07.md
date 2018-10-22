@@ -2,7 +2,7 @@
 
 #### In Class:
 * HW Discussion: The Little Island
-* 12 Principles: Nathaniel + Karla - Arcs and Secondary Action
+* 12 Principles: 7. Arcs and 8. Secondary Action - Nathaniel + Karla 
 * Intro to Motion Graphics
 * Intro to After Effects
 
