@@ -6,6 +6,10 @@
 * Intro to After Effects
 
 #### Exercise:
+* Create a Character Using Layers in PS
+* Import as a composition in AE
+
+#### Resources:
 * [After Effects Bouncing Ball Tutorial](https://www.idearefinery.net/tutorials/introduction-after-effects-part-2-the-ae-interface-3/)
 
 #### Assignment:
