@@ -1,4 +1,5 @@
 #### Week 07 - October 23
+
 #### In Class:
 * HW Discussion: The Little Island
 * 12 Principles: Nathaniel + Karla - Arcs and Secondary Action
