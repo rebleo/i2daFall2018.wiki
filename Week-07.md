@@ -14,9 +14,11 @@
 #### Resources:
 * [AE Keyboard Shortcuts](http://oldobjectsnewideas.com/ida/AE_keyboard.jpg)
 * [Getting Started w/ Terry White](https://www.youtube.com/watch?v=8LtY7qWWyAY)
-* [After Effects Bouncing Ball Tutorial](https://www.idearefinery.net/tutorials/introduction-after-effects-part-2-the-ae-interface-3/)
+
 #### Homework:
 * Read: Motion Graphics Chapter 2, 3 + 4
+* Do: * [After Effects Bouncing Ball Tutorial](https://www.idearefinery.net/tutorials/introduction-after-effects-part-2-the-ae-interface-3/)
+
 #### Assignment:
 (from week 06)
 - Krystal [video response](https://krystalkreations339590994.wordpress.com/little-island-2)
