@@ -6,7 +6,7 @@
 * Intro to After Effects
 
 #### Exercise:
-* 
+* [After Effects Bouncing Ball Tutorial](https://www.idearefinery.net/tutorials/introduction-after-effects-part-2-the-ae-interface-3/)
 
 #### Assignment:
 - Krystal [video response](https://krystalkreations339590994.wordpress.com/little-island-2)
