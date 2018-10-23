@@ -26,3 +26,5 @@
 - Munesh [The Little Island](https://introtodigitalanimination.wordpress.com/2018/10/21/the-little-island/) 
 - Christina [Little Island Response](https://overthinkerunderdog.wordpress.com/2018/10/22/the-little-island/)
 - Nava [The Little Island Response](https://somethingoldsomethingnew2.wordpress.com/2018/10/22/the-little-island-response/)
+
+-Nick [The Little Island Response](https://ntorre315.wordpress.com/2018/10/23/the-little-island/)
