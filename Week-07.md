@@ -20,9 +20,10 @@
 #### Homework:
 * Read: Motion Graphics Chapter 2, 3 + 4
 * Watch + Do: [After Effects Bouncing Ball Tutorial](https://www.idearefinery.net/tutorials/introduction-after-effects-part-2-the-ae-interface-3/) Chapters 1, 2 + 3
+* [Share](https://github.com/rebleo/i2daFall2018/wiki/Week-08#assignment): Create a blog post with an image of either your Photoshop/AE Character or a moment from what you made during the tutorial with a few sentences about your process getting started with After Effects this week. 
 
 #### Assignment:
-(from week 06)
+Response to The Little Island
 - Krystal [video response](https://krystalkreations339590994.wordpress.com/little-island-2)
 - Alana [Video response](https://act18396309502.wordpress.com/2018/10/19/the-little-island/)
 - Munesh [The Little Island](https://introtodigitalanimination.wordpress.com/2018/10/21/the-little-island/) 
