@@ -6,6 +6,8 @@
 * Intro to Motion Graphics
 * Intro to After Effects
 
+[** Class Notes](http://oldobjectsnewideas.com/ida/fall2018/week7.pdf)
+
 #### Exercise:
 * Create a Character Using Layers in PS
 * Import as a composition in AE
