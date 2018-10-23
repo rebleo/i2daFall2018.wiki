@@ -32,3 +32,4 @@
 - Faith [The Little Island](https://medium.com/@faithmayan/the-little-island-acbbcf809bef)
 - Caridad [The Little Island](https://caridadcano.wordpress.com/2018/10/23/the-little-island/)
 - Mai [The Little Island Response](https://whydoesmaihaveablog.wordpress.com/2018/10/23/the-little-island-response/)
+- Nathaniel Romain[The Little Island Response](https://nathanielromain.wordpress.com/2018/10/23/the-little-island/)
