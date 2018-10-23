@@ -18,7 +18,6 @@
 #### Homework:
 * Read: Motion Graphics Chapter 2, 3 + 4
 * Watch + Do: [After Effects Bouncing Ball Tutorial](https://www.idearefinery.net/tutorials/introduction-after-effects-part-2-the-ae-interface-3/) Chapters 1, 2 + 3
-* Do: In your sketch book - start brainstorming ideas for your 10 second AE animation. What do you want to animate? How do you want to create your assets?
 
 #### Assignment:
 (from week 06)
