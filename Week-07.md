@@ -28,3 +28,4 @@
 - Nava [The Little Island Response](https://somethingoldsomethingnew2.wordpress.com/2018/10/22/the-little-island-response/)
 - Nick [The Little Island Response](https://ntorre315.wordpress.com/2018/10/23/the-little-island/)
 - Ronaldo [Response](https://ronnieav.wordpress.com/2018/10/23/week-6-assignment/)
+- Gabriel [The little island](https://gabrielsibrian.wordpress.com/2018/10/23/the-little-island-response/)]
