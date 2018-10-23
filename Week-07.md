@@ -35,3 +35,4 @@
 - Nathaniel Romain[The Little Island Response](https://nathanielromain.wordpress.com/2018/10/23/the-little-island/)
 - Marilyn [The Little Island Response](https://velvetburn64.wordpress.com/2018/10/23/the-little-island-response/)
 - Tamille [The Little Island Response](https://tamillecgerson.wordpress.com/2018/10/23/the-little-island-response/) 
+- Karla [The Little Island Response](https://arts193.art.blog/)
