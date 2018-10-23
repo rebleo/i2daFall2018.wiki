@@ -29,3 +29,4 @@
 - Nick [The Little Island Response](https://ntorre315.wordpress.com/2018/10/23/the-little-island/)
 - Ronaldo [Response](https://ronnieav.wordpress.com/2018/10/23/week-6-assignment/)
 - Gabriel [The little island](https://gabrielsibrian.wordpress.com/2018/10/23/the-little-island-response/)
+- Faith [The Little Island](https://medium.com/@faithmayan/the-little-island-acbbcf809bef)
