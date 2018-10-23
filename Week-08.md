@@ -8,6 +8,7 @@ Week 08 - October 30
 * [Animating w/ Shape Layers](https://www.idearefinery.net/tutorials/animating-with-shape-layers-in-after-effects/)
 
 #### Homework:
+
 #### Assignment:
 Getting started with After Effects characters + notes:
 * Student 1
