@@ -11,5 +11,4 @@ Week 08 - October 30
 
 #### Assignment:
 Getting started with After Effects characters + notes:
-* Student 1
-* student 2
+- Karla [After Effects hw](https://arts193.art.blog)
