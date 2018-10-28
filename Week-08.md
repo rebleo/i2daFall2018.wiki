@@ -13,3 +13,4 @@ Week 08 - October 30
 Getting started with After Effects characters + notes:
 - Karla [After Effects hw](https://arts193.art.blog)
 - Krystal [After Effects Project](https://krystalkreations339590994.wordpress.com/2018/10/26/after-effects-first-projects-and-expressions/)
+- Nathaniel [ After Effect Project ](https://vimeo.com/user90659903/review/297615528/63fff5df1b)
