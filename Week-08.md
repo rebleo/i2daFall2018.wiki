@@ -5,6 +5,7 @@ Week 08 - October 30
 * Shape Layers in AE
 
 #### Resources:
+* [Shape Layers](https://nofilmschool.com/2018/05/beginners-guide-shape-layers-adobe-after-effects)
 * [Animating w/ Shape Layers](https://www.idearefinery.net/tutorials/animating-with-shape-layers-in-after-effects/)
 
 #### Homework:
