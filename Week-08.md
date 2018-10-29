@@ -10,6 +10,9 @@ Week 08 - October 30
 * [Animating w/ Shape Layers](https://www.idearefinery.net/tutorials/animating-with-shape-layers-in-after-effects/)
 
 #### Homework:
+* Watch: [Sita Sings the Blues](http://www.sitasingstheblues.com/watch.html) (81 minutes) - Nina Paley, 2009
+* Share: Images from your favorite SStB moments and a few sentences about what you see. 
+* Come up with ideas of what you want to do for your AE project - come to class ready to get to work on it. 
 
 #### Assignment:
 Getting started with After Effects characters + notes:
