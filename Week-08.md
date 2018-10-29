@@ -14,3 +14,4 @@ Getting started with After Effects characters + notes:
 - Karla [After Effects hw](https://arts193.art.blog)
 - Krystal [After Effects Project](https://krystalkreations339590994.wordpress.com/2018/10/26/after-effects-first-projects-and-expressions/)
 - Nathaniel [ After Effect Project ](https://vimeo.com/297615528)
+-Nava [After Effects Project](https://somethingoldsomethingnew2.wordpress.com/2018/10/29/after-effects/)
