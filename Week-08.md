@@ -24,4 +24,4 @@ Getting started with After Effects characters + notes:
 - Nick [After Effects HW](https://ntorre315.wordpress.com/2018/10/30/after-effects-homework/)
 - Munesh [After Effects](https://introtodigitalanimination.wordpress.com/2018/10/30/after-effects/)
 - Ronaldo [Homework](https://ronnieav.wordpress.com/2018/10/30/after-effects/)
-- Gabriel [HW](https://wordpress.com/view/gabrielsibrian.wordpress.com)
+- Gabriel [HW](https://gabrielsibrian.wordpress.com/2018/10/30/after-effects/)
