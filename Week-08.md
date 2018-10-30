@@ -27,3 +27,5 @@ Getting started with After Effects characters + notes:
 - Gabriel [HW](https://gabrielsibrian.wordpress.com/2018/10/30/after-effects/)
 - Christina [After Effects](https://overthinkerunderdog.wordpress.com/2018/10/30/after-effects/)
 - Marilyn [After Effects](https://velvetburn64.wordpress.com/2018/10/30/getting-started-with-after-effects/)
+- Faith [After Effects HW](https://medium.com/@faithmayan/after-effects-f115e28ca367?source=your_stories_page)
+-------------------------
