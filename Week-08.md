@@ -9,6 +9,7 @@ Week 08 - October 30
 * [Shape Layers](https://www.youtube.com/watch?v=jEwJYxtBbTw)
 * [Animating w/ Shape Layers](https://www.idearefinery.net/tutorials/animating-with-shape-layers-in-after-effects/)
 * [Lynda - AE Essential Training](https://www.lynda.com/After-Effects-tutorials/Welcome/504060/579344-4.html), 4 hours
+  * [Chapter 2.1 - Understanding Keyframe Interpolations](https://www.lynda.com/After-Effects-tutorials/Understanding-keyframe-Interpolations/504060/579355-4.html)
 
 #### Homework:
 * Watch: [Sita Sings the Blues](http://www.sitasingstheblues.com/watch.html) (81 minutes) - Nina Paley, 2009
