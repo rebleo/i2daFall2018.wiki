@@ -21,3 +21,4 @@ Getting started with After Effects characters + notes:
 - Nathaniel [ After Effect Project ](https://vimeo.com/297615528)
 - Nava [After Effects Project](https://somethingoldsomethingnew2.wordpress.com/2018/10/29/after-effects/
 - Alana [After Effects HW] (https://act18396309502.wordpress.com/2018/10/29/after-effects/)
+- Nick [After Effects HW](https://ntorre315.wordpress.com/2018/10/30/after-effects-homework/)
