@@ -1,6 +1,8 @@
 Week 09 - November 6
 #### In Class:
+* HW Discussion
 * 12 Principles: Gabriel + Nicholas- 11. Solid Drawing and 12. Appeal
+* Screening: Image compositing + the puppet
 * [Rotoscoping Exercise](https://helpx.adobe.com/after-effects/how-to/rotoscoping.html)
 
 #### Resources:
