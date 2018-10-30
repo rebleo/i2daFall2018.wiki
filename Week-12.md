@@ -3,7 +3,7 @@ Week 12 - November 27
 * 12 Principles: Alana + Christina - 9, 10, 11 +12
 * 
 
-#### Resources:
+#### AE Resources:
 * [Combining Compositions](https://www.youtube.com/watch?v=rxLxp3cB29k&pbjreload=10)
 
 #### HW: 
