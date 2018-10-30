@@ -32,4 +32,5 @@ Getting started with After Effects characters + notes:
 - Caridad [After Effects HW](https://caridadcano.wordpress.com/2018/10/30/ae-bouncing-ball/)
 - Greg [After Effects](https://gregorykarats.wordpress.com/2018/10/30/after-effects/)
 - Mai [After Effects Homework](https://whydoesmaihaveablog.wordpress.com/2018/10/30/after-effects-homework/)
+- Tamille [After Effect Homework](https://tamillecgerson.wordpress.com/2018/10/30/after-effects-hw/)
 -------------------------
