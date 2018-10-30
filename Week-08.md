@@ -25,3 +25,4 @@ Getting started with After Effects characters + notes:
 - Munesh [After Effects](https://introtodigitalanimination.wordpress.com/2018/10/30/after-effects/)
 - Ronaldo [Homework](https://ronnieav.wordpress.com/2018/10/30/after-effects/)
 - Gabriel [HW](https://gabrielsibrian.wordpress.com/2018/10/30/after-effects/)
+- Christina [After Effects](https://overthinkerunderdog.wordpress.com/2018/10/30/after-effects/)
