@@ -3,8 +3,10 @@ Week 09 - November 6
 * 12 Principles: Gabriel + Nicholas- 11. Solid Drawing and 12. Appeal
 
 #### Resources:
+* [Working w/ Masks](https://vimeo.com/66101243)
 * [Lynda - Creating Animated Puppets in AE](https://www.lynda.com/After-Effects-CS5-tutorials/Creating-Animated-Characters-in-After-Effects/83787-2.html), 4 hours
 * [Lynda - Intro to Keying](https://www.lynda.com/Photography-tutorials/introduction-keying-After-Effects/112587/595188-4.html)
+
 
 #### HW: 
 
