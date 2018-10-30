@@ -2,7 +2,7 @@ Week 09 - November 6
 #### In Class:
 * 12 Principles: Gabriel + Nicholas- 11. Solid Drawing and 12. Appeal
 * HW Discussion
-* Project 3 Discussion
+* Project 3 Pitch Discussion
 * Screening: Image compositing + the puppet
 * Project 3 Studio
 
