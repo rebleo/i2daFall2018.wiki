@@ -1,7 +1,7 @@
 #### Week 07 - October 23
 
 #### In Class:
-* 12 Principles: 7. Arcs and 8. Secondary Action - Nathaniel + Karla 
+* [12 Principles: 7. Arcs and 8. Secondary Action - Nathaniel + Karla](http://oldobjectsnewideas.com/ida/fall2018/nathaniel_Karla.pdf)
 * HW Discussion: The Little Island
 * Intro to Motion Graphics
 * Intro to After Effects
