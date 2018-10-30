@@ -7,7 +7,7 @@ Week 09 - November 6
 * Project 3 Studio
 
 #### Exercise:
-* [Rotoscoping Exercise](https://helpx.adobe.com/after-effects/how-to/rotoscoping.html)
+* [Rotoscoping Tutorial](https://helpx.adobe.com/after-effects/how-to/rotoscoping.html)
 
 #### Resources:
 * [Lynda - Creating Animated Puppets in AE](https://www.lynda.com/After-Effects-CS5-tutorials/Creating-Animated-Characters-in-After-Effects/83787-2.html), 4 hours
