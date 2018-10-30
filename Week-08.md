@@ -31,6 +31,7 @@ Getting started with After Effects characters + notes:
 - Faith [After Effects HW](https://medium.com/@faithmayan/after-effects-f115e28ca367?source=your_stories_page)
 - Caridad [After Effects HW](https://caridadcano.wordpress.com/2018/10/30/ae-bouncing-ball/)
 - Greg [After Effects](https://gregorykarats.wordpress.com/2018/10/30/after-effects/)
+- Catherine [After Effects](https://medium.com/@neraida38/after-effects-tutorial-hw-d752d69f8c47)
 - Mai [After Effects Homework](https://whydoesmaihaveablog.wordpress.com/2018/10/30/after-effects-homework/)
 - Tamille [After Effect Homework](https://tamillecgerson.wordpress.com/2018/10/30/after-effects-hw/)
 -------------------------
