@@ -16,7 +16,7 @@ Post a link to the main page of your blog.
 
 * Krystal - [Krystal Kreations](https://krystalkreations339590994.wordpress.com)
 
-* Tamille
+* Tamille - [Tamille's Blog](https://https://tamillecgerson.wordpress.com/)
 
 * Nava - [Something Old Something New](https://somethingoldsomethingnew2.wordpress.com)
 
