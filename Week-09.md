@@ -1,6 +1,7 @@
 Week 09 - November 6
 #### In Class:
 * 12 Principles: Gabriel + Nicholas- 11. Solid Drawing and 12. Appeal
+* [Rotoscoping Exercise](https://helpx.adobe.com/after-effects/how-to/rotoscoping.html)
 
 #### Resources:
 * [Working w/ Masks](https://vimeo.com/66101243)
