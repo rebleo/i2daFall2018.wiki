@@ -11,6 +11,8 @@ Week 08 - October 30
 * [Lynda - AE Essential Training](https://www.lynda.com/After-Effects-tutorials/Welcome/504060/579344-4.html), 4 hours
   * [Chapter 2.1 - Understanding Keyframe Interpolations](https://www.lynda.com/After-Effects-tutorials/Understanding-keyframe-Interpolations/504060/579355-4.html)
   * [Chapter 2.6 - Understanding Anchor Point Fundamentals](https://www.lynda.com/After-Effects-tutorials/Anchor-point-fundamentals/504060/579360-4.html)
+  * [Chapter 2.7 - Parenting](https://www.lynda.com/After-Effects-tutorials/Parenting/504060/579361-4.html)
+  
 
 #### Homework:
 * Watch: [Sita Sings the Blues](http://www.sitasingstheblues.com/watch.html) (81 minutes) - Nina Paley, 2009
