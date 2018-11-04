@@ -20,7 +20,6 @@ Week 09 - November 6
 #### HW: 
 
 Krystal - [Sita Sings The Blues](https://krystalkreations339590994.wordpress.com/2018/11/01/sita-sings-the-blues/)
-
 Munesh - [Sita Sings the Blues](https://introtodigitalanimination.wordpress.com/2018/11/04/sita-sings-the-blues/)
 
 #### Student Work:
