@@ -24,6 +24,7 @@ Krystal - [Sita Sings The Blues](https://krystalkreations339590994.wordpress.com
 Munesh - [Sita Sings the Blues](https://introtodigitalanimination.wordpress.com/2018/11/04/sita-sings-the-blues/)
 
 Alana - [Sita Sings the Blueus] (https://act18396309502.wordpress.com/2018/11/05/sita-sings-the-blues/)
-#### Student Work:
 
 Karla - [Sita Sings The Blues](https://arts193.art.blog/2018/11/05/sita-sings-the-blues/)
+
+#### Student Work:
