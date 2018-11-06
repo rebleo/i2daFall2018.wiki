@@ -20,9 +20,11 @@ Week 09 - November 6
 * [Writing Text w/ Pen + Stroke](https://www.youtube.com/watch?v=LSmDzScPsTY)
 * [5 Quick Expressions](https://www.youtube.com/watch?v=jwh2QcNp_Gs)
 
+#### Homework:
+* Continue working on [Project 3](http://oldobjectsnewideas.com/ida/fall2018/aeProject.pdf). Come to class next week prepared to (briefly) talk about your idea + where you are in your process AND complete with assets to make your project. You will have almost the entire class to work on your project.
+* To help you with the above - do any of the tutorials I have posted above, on [last week's page](https://github.com/rebleo/i2daFall2018/wiki/Week-08) or you find in your own research. 
 
-#### HW: 
-
+#### Sita Sings the Blues HW: 
 Krystal - [Sita Sings The Blues](https://krystalkreations339590994.wordpress.com/2018/11/01/sita-sings-the-blues/)
 
 Munesh - [Sita Sings the Blues](https://introtodigitalanimination.wordpress.com/2018/11/04/sita-sings-the-blues/)
@@ -55,4 +57,3 @@ Tamille - [Sita Sings the Blues](https://tamillecgerson.wordpress.com/2018/11/06
 
 Mai - [Sita Sings the Blues](https://whydoesmaihaveablog.wordpress.com/2018/11/06/sita-sings-the-blues/)
 
-#### Assignment:
