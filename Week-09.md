@@ -43,4 +43,6 @@ Nathaniel - [Sita Sings The Blues](https://nathanielromain.wordpress.com/2018/11
 
 Marilyn - [Sita Sings the Blues](https://velvetburn64.wordpress.com/2018/11/06/sita-sings-the-blues/)
 
+Nava - [SStB Response](https://somethingoldsomethingnew2.wordpress.com/2018/11/06/sita-sings-the-blues/)
+
 #### Student Work:
