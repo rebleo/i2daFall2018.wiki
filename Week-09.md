@@ -39,4 +39,6 @@ Caridad - [Sita Sings The Blues](https://caridadcano.wordpress.com/2018/11/06/si
 
 Nick - [Sita Sings the Blues HW](https://ntorre315.wordpress.com/2018/11/06/sita-sings-the-blues-hw/)
 
+Nathaniel - [Sita Sings The Blues](https://nathanielromain.wordpress.com/2018/11/06/sita-sings-the-blue/)
+
 #### Student Work:
