@@ -6,6 +6,8 @@ Week 09 - November 6
 * Screening: Image compositing + the puppet
 * Project 3 Studio
 
+[**Class Notes](http://oldobjectsnewideas.com/ida/fall2018/week9.pdf)
+* [AE Puppet + Camera Notes](http://oldobjectsnewideas.com/ida/fall2018/puppet.pdf)
 #### Exercise:
 * [Rotoscoping Tutorial](https://helpx.adobe.com/after-effects/how-to/rotoscoping.html)
 
@@ -51,4 +53,4 @@ Tamille - [Sita Sings the Blues](https://tamillecgerson.wordpress.com/2018/11/06
 
 Mai - [Sita Sings the Blues](https://whydoesmaihaveablog.wordpress.com/2018/11/06/sita-sings-the-blues/)
 
-#### Student Work:
+#### Assignment:
