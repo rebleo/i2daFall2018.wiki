@@ -1,6 +1,6 @@
 Week 09 - November 6
 #### In Class:
-* 12 Principles: Gabriel + Nicholas- 11. Solid Drawing and 12. Appeal
+* 12 Principles: [Gabriel + Nicholas- 11. Solid Drawing and 12. Appeal](http://oldobjectsnewideas.com/ida/fall2018/Solid_Drawing_Appeal.pdf)
 * HW Discussion
 * Project 3 Pitch Discussion
 * Screening: Image compositing + the puppet
