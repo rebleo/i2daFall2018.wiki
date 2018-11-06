@@ -29,6 +29,8 @@ Karla - [Sita Sings The Blues](https://arts193.art.blog/2018/11/05/sita-sings-th
 
 Faith - [Sita Sings The Blues](https://medium.com/@faithmayan/sita-sings-the-blues-90783d06fd3a)
 
+Kenny - [Sita Sings the Blues](https://seokenny04.wordpress.com/2018/11/06/sita-sings-the-blues/)
+
 Ronaldo - [Homework](https://ronnieav.wordpress.com/2018/11/06/sita-sings-the-blues-response/)
 
 Christina - [Sita Sings The Blues](https://overthinkerunderdog.wordpress.com/2018/11/06/sita-sings-the-blues/)
