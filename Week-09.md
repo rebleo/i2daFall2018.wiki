@@ -35,4 +35,6 @@ Christina - [Sita Sings The Blues](https://overthinkerunderdog.wordpress.com/201
 
 Caridad - [Sita Sings The Blues](https://caridadcano.wordpress.com/2018/11/06/sita-sings-the-blues/)
 
+Nick - [Sita Sings the Blues HW](https://ntorre315.wordpress.com/2018/11/06/sita-sings-the-blues-hw/)
+
 #### Student Work:
