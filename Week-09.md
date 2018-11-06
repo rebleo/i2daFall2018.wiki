@@ -7,7 +7,7 @@ Week 09 - November 6
 * Project 3 Studio
 
 [**Class Notes](http://oldobjectsnewideas.com/ida/fall2018/week9.pdf)
-* [AE Puppet + Camera Notes](http://oldobjectsnewideas.com/ida/fall2018/puppet.pdf)
+[AE Puppet + Camera Notes](http://oldobjectsnewideas.com/ida/fall2018/puppet.pdf)
 #### Exercise:
 * [Rotoscoping Tutorial](https://helpx.adobe.com/after-effects/how-to/rotoscoping.html)
 
