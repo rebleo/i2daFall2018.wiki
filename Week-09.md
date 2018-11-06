@@ -27,4 +27,6 @@ Alana - [Sita Sings the Blueus] (https://act18396309502.wordpress.com/2018/11/05
 
 Karla - [Sita Sings The Blues](https://arts193.art.blog/2018/11/05/sita-sings-the-blues/)
 
+Faith - [Sita Sings The Blues](https://medium.com/@faithmayan/sita-sings-the-blues-90783d06fd3a)
+
 #### Student Work:
