@@ -21,7 +21,7 @@ Week 09 - November 6
 * [5 Quick Expressions](https://www.youtube.com/watch?v=jwh2QcNp_Gs)
 
 #### Homework:
-* Continue working on [Project 3](http://oldobjectsnewideas.com/ida/fall2018/aeProject.pdf). Come to class next week prepared to (briefly) talk about your idea + where you are in your process AND complete with assets to make your project. You will have almost the entire class to work on your project.
+* Continue working on [Project 3](http://oldobjectsnewideas.com/ida/fall2018/aeProject.pdf). Come to class next week prepared to (briefly) talk about your idea + where you are in your process AND complete with assets to make your project. You will have almost the entire class to work on your project. If you want feedback on anything from the class post links to  images or videos [here](https://github.com/rebleo/i2daFall2018/wiki/Week-10#student-work).
 * To help you with the above - do any of the tutorials I have posted above, on [last week's page](https://github.com/rebleo/i2daFall2018/wiki/Week-08) or you find in your own research. 
 
 #### Sita Sings the Blues HW: 
