@@ -31,4 +31,6 @@ Faith - [Sita Sings The Blues](https://medium.com/@faithmayan/sita-sings-the-blu
 
 Ronaldo - [Homework](https://ronnieav.wordpress.com/2018/11/06/sita-sings-the-blues-response/)
 
+Christina - [Sita Sings The Blues](https://overthinkerunderdog.wordpress.com/2018/11/06/sita-sings-the-blues/)
+
 #### Student Work:
