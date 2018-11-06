@@ -41,6 +41,6 @@ Nick - [Sita Sings the Blues HW](https://ntorre315.wordpress.com/2018/11/06/sita
 
 Nathaniel - [Sita Sings The Blues](https://nathanielromain.wordpress.com/2018/11/06/sita-sings-the-blue/)
 
-Marilyn - [Sita Sings the Blues](velvetburn64.wordpress.com/2018/11/06/sita-sings-the-blues/)
+Marilyn - [Sita Sings the Blues](https://velvetburn64.wordpress.com/2018/11/06/sita-sings-the-blues/)
 
 #### Student Work:
