@@ -33,4 +33,6 @@ Ronaldo - [Homework](https://ronnieav.wordpress.com/2018/11/06/sita-sings-the-bl
 
 Christina - [Sita Sings The Blues](https://overthinkerunderdog.wordpress.com/2018/11/06/sita-sings-the-blues/)
 
+Caridad - [Sita Sings The Blues](https://caridadcano.wordpress.com/2018/11/06/sita-sings-the-blues/)
+
 #### Student Work:
