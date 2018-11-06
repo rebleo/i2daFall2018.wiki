@@ -8,6 +8,6 @@ Week 10 - November 13
 * [Combining Compositions](https://www.youtube.com/watch?v=rxLxp3cB29k&pbjreload=10)
 
 #### HW: 
-* Finish Project 3 - Upload it to Vimeo + post a link to the wiki before noon the day of class. Be prepared for critique next week.
+* Finish Project 3 - Upload it to Vimeo + [post a link to the wiki](https://github.com/rebleo/i2daFall2018/wiki/Week-11#ae---project-3) before noon the day of class. Be prepared for critique next week.
 
 #### Student Work:
