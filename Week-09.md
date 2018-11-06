@@ -47,4 +47,6 @@ Nava - [SStB Response](https://somethingoldsomethingnew2.wordpress.com/2018/11/0
 
 Gabriel - [Sita Sings the Blues](https://gabrielsibrian.wordpress.com/2018/11/06/sita-sings-the-blues/)
 
+Tamille - [Sita Sings the Blues](https://tamillecgerson.wordpress.com/2018/11/06/sita-sings-the-blues/)
+
 #### Student Work:
