@@ -7,6 +7,4 @@ Week 11 - November 20
 #### Resources:
 * [Combining Compositions](https://www.youtube.com/watch?v=rxLxp3cB29k&pbjreload=10)
 
-#### HW: 
-
-#### Student Work:
+#### AE - Project 3:
