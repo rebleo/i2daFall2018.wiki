@@ -2,6 +2,7 @@ Week 10 - November 13
 
 #### In Class:
 * 12 Principles: Nava + Tamille - Principles 1, 2, 3 + 4
+* Project 3 Quick Discussion 
 * Project 3 Studio
 
 #### Resources:
