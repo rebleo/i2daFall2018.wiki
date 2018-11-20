@@ -1,7 +1,7 @@
 Week 10 - November 13
 
 #### In Class:
-* 12 Principles: Nava + Tamille - Principles 1, 2, 3 + 4
+* 12 Principles: [Nava + Tamille - Principles 1, 2, 3 + 4](http://oldobjectsnewideas.com/ida/fall2018/34animation.pdf)
 * Project 3 Quick Discussion 
 * Project 3 Studio
 
