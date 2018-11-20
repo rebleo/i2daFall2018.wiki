@@ -41,5 +41,7 @@ Mai - [Project 3 ](https://vimeo.com/266318777)
 
 Nathaniel - [Project 3](https://vimeo.com/301879092)
 
+Gabriel - [Project 3](https://vimeo.com/301882191)
+
 #### HomeWork:
 * For next week ...
