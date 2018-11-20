@@ -46,4 +46,4 @@ Gabriel - [Project 3](https://vimeo.com/301882191)
 Tamille - [Project 3](https://vimeo.com/301897777)
 
 #### HomeWork:
-* For next week: Come up with an idea for your final project. Think about what tools you want to use to create it. ** I strongly suggest you continue working with After Effects. **
+* For next week: Come up with an idea for your final project. Think about what tools you want to use to create it. **I strongly suggest you continue working with After Effects.**
