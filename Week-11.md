@@ -35,5 +35,7 @@ Marilyn - [Project 3](https://vimeo.com/301791988)
 
 Greg - [Project3](https://player.vimeo.com/video/301814230)
 
+Catherine - [Project 3](https://vimeo.com/301867803)
+
 #### HomeWork:
 * For next week ...
