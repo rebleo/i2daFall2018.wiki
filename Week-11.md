@@ -19,3 +19,5 @@ Karla - [PROJECT 3](https://vimeo.com/301538081)
 Kenny - [Project 3](https://vimeo.com/301713971)
 
 Alana- [Project 3](https://vimeo.com/301647403)
+
+Faith- [Project 3] 
