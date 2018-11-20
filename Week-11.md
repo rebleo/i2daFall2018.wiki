@@ -39,5 +39,7 @@ Catherine - [Project 3](https://vimeo.com/301867803)
 
 Mai - [Project 3 ](https://vimeo.com/266318777)
 
+Nathaniel - [Project 3](https://vimeo.com/301879092)
+
 #### HomeWork:
 * For next week ...
