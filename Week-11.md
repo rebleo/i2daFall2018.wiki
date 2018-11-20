@@ -32,5 +32,8 @@ Faith - [Project 3](https://vimeo.com/301760070)
 Caridad-[Project 3](https://youtu.be/JvBrbdGh0Uw)
 
 Marilyn - [Project 3](https://vimeo.com/301791988)
+
+Greg - [Project3](https://player.vimeo.com/video/301814230)
+
 #### HomeWork:
 * For next week ...
