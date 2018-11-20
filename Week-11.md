@@ -43,5 +43,7 @@ Nathaniel - [Project 3](https://vimeo.com/301879092)
 
 Gabriel - [Project 3](https://vimeo.com/301882191)
 
+Tamille - [Project 3](https://vimeo.com/301897777)
+
 #### HomeWork:
 * For next week ...
