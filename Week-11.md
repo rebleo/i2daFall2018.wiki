@@ -29,5 +29,7 @@ Christina - [Project3](https://vimeo.com/301755504)
 
 Faith - [Project 3](https://vimeo.com/301760070)
 
+Caridad-[Project 3](https://youtu.be/JvBrbdGh0Uw)
+
 #### HomeWork:
 * For next week ...
