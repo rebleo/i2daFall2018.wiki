@@ -25,5 +25,7 @@ Nick - [Project 3](https://ntorre315.wordpress.com/2018/11/20/project-3/)
 
 Ronaldo - [Project 3](https://vimeo.com/301735045)
 
+Christina - [Project3](https://vimeo.com/301755504)
+
 #### HomeWork:
 * For next week ...
