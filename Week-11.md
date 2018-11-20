@@ -46,4 +46,4 @@ Gabriel - [Project 3](https://vimeo.com/301882191)
 Tamille - [Project 3](https://vimeo.com/301897777)
 
 #### HomeWork:
-* For next week: Come up with an idea for your final project. Think about what tools you want to use to create it. **I strongly suggest you continue working with After Effects.**
+* For next week: Come up with an idea for your final project. Think about what tools you want to use to create it. **I strongly suggest you continue working with After Effects.** Begin project: research, brainstorm, writing script, create concept art, storyboard. Come to class prepared to work on your storyboard. Whether physical or digital all frames must be at least 5 x 7"‼️ You will have time to work on storyboards in the first half of the class and we will loook at them + discuss your project at the end of class.
