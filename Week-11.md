@@ -23,5 +23,7 @@ Alana- [Project 3](https://vimeo.com/301647403)
 
 Nick - [Project 3](https://ntorre315.wordpress.com/2018/11/20/project-3/)
 
+Ronaldo - [Project 3](https://vimeo.com/301735045)
+
 #### HomeWork:
 * For next week ...
