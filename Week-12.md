@@ -4,8 +4,8 @@ Week 12 - November 27
 * 
 
 #### AE Resources:
-* [Combining Compositions](https://www.youtube.com/watch?v=rxLxp3cB29k&pbjreload=10)
 
 #### HW: 
+* Create an animatic for your final project
 
 #### Student Work:
