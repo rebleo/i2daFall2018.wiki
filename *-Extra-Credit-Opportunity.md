@@ -5,4 +5,4 @@ Using your Student ID the price of admission is $18. BUT they have "pay-what-you
 
 ##### Student Whitney Trips:
 * 
-* 
+* karla- [extra credit](https://arts193.art.blog/2018/11/26/programmed-rules-codes-choreographies-in-art-1965-2018/)
