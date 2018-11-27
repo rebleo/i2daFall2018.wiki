@@ -1,7 +1,9 @@
 Week 12 - November 27
 #### In Class:
+* 12 Principles: Ken + Marilyn - 5, 6 7, 8
 * 12 Principles: Alana + Christina - 9, 10, 11 +12
 * Screening: Animatics
+* Work on Storyboards
 * Look at Storyboards + Final Project Discussion
 
 #### AE Resources:
