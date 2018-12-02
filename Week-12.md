@@ -14,3 +14,5 @@ Week 12 - November 27
 * Finish the storyboards you worked on today. From these images, find sound or record dialog to create an animatic for your final project. Export it as: H.264 1920 x 1080!! Upload it to Vimeo + post a link below. 
 
 #### Final Project Animatics:
+
+- Krystal Ebron [YEEZY AD Animatic](https://vimeo.com/303953525)
