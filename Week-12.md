@@ -28,4 +28,4 @@ Week 12 - November 27
 - Mai [Animatic](https://vimeo.com/304432769)
 - Marilyn [Animatic](https://vimeo.com/304436451)
 - nate [Animatic](https://vimeo.com/304422865)
-- Caridad [Animatic]()
+- Caridad [Animatic](https://vimeo.com/304451676)
