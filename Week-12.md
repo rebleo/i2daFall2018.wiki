@@ -25,3 +25,4 @@ Week 12 - November 27
 - Munesh [Animatic](https://vimeo.com/304370327)
 - Karla [Animatic](https://vimeo.com/304210070)
 - Gabriel [Animatic](https://vimeo.com/304410360)
+- Mai [Animatic](https://vimeo.com/304432769)
