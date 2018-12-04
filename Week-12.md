@@ -17,4 +17,4 @@ Week 12 - November 27
 
 - Krystal Ebron [YEEZY AD Animatic](https://vimeo.com/303953525)
 - Ronaldo [Animatic](https://vimeo.com/304218749)
-- Nava [Animatic-Home](https://vimeo.com/user69702648/review/304334139/2d2a9897b8)
+- Nava [Animatic-Home](https://vimeo.com/304334139)
