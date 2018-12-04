@@ -20,3 +20,4 @@ Week 12 - November 27
 - Nava [Animatic-Home](https://vimeo.com/304334139)
 - Faith [Animatic](https://vimeo.com/304341354)
 - Christina [Animatic](https://vimeo.com/301758791)
+- Nick [Animatic](https://vimeo.com/304363578)
