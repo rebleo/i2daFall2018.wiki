@@ -23,3 +23,4 @@ Week 12 - November 27
 - Christina [Animatic](https://vimeo.com/301758791)
 - Nick [Animatic](https://vimeo.com/304363578)
 - Munesh [Animatic](https://vimeo.com/304370327)
+- Karla [Animatic](https://vimeo.com/304210070)
