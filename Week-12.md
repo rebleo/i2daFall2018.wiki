@@ -16,3 +16,4 @@ Week 12 - November 27
 #### Final Project Animatics:
 
 - Krystal Ebron [YEEZY AD Animatic](https://vimeo.com/303953525)
+- Ronaldo [Animatic](https://vimeo.com/304218749)
