@@ -4,5 +4,5 @@ Go to the Whitney Museum of American Art + see the exhibition [Programmed: Rules
 Using your Student ID the price of admission is $18. BUT they have "pay-what-you-wish" (maybe a dime?) admission on Friday evenings after 7.  
 
 ##### Student Whitney Trips:
-* Faith- [Extra Credit]
+* Faith- [Extra Credit](https://medium.com/@faithmayan/programmed-rules-codes-choreographies-in-art-exhibition-512c1f2a6d12)
 * karla- [extra credit](https://arts193.art.blog/2018/11/26/programmed-rules-codes-choreographies-in-art-1965-2018/)
