@@ -8,5 +8,5 @@
 * Ronaldo Villeda [Hot Sauce Commercial](https://vimeo.com/306470824)
 * Munesh Seth [Kevin's Heart](https://vimeo.com/306924849)
 * Karla [Self Care](https://vimeo.com/306571739)
-* Faith [Final Project](https://vimeo.com/304341354)
+* Faith [Final Project](https://youtu.be/DXBt7HwZ9L0)
 * Mai Dror [Final Project](https://vimeo.com/306953857)
