@@ -11,3 +11,4 @@
 * Faith [Final Project](https://youtu.be/DXBt7HwZ9L0)
 * Mai Dror [Final Project](https://vimeo.com/306953857)
 * Marilyn Saez [Final Project The Gingerbread House](https://youtu.be/ipabO2CkeLE)
+* Tamille Gerson [Final Project] (https://www.youtube.com/watch?v=1HDvIm48lsY)
