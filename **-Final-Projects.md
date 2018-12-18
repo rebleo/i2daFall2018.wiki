@@ -12,4 +12,4 @@
 * Mai Dror [Final Project](https://vimeo.com/306953857)
 * Marilyn Saez [Final Project The Gingerbread House](https://youtu.be/ipabO2CkeLE)
 * Tamille Gerson [Final Project](https://www.youtube.com/watch?v=1HDvIm48lsY)
-* Caridad Cano [Final Project] (https://youtu.be/HzTNf_5o8ts)
+* Caridad Cano [Final Project](https://youtu.be/HzTNf_5o8ts)
