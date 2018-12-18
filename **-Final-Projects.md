@@ -1,6 +1,6 @@
 #### Final Critique - December 18
 
-* Alana Final (https://www.youtube.com/watch?v=aqSv58PSqFk&feature=youtu.be)
+* Alana Tanzi [GAMERCON] (https://www.youtube.com/watch?v=aqSv58PSqFk&feature=youtu.be)
 * Nava Gross [Final Project](https://vimeo.com/306701537)
 * Krystal Ebron [YEEZY AD](https://vimeo.com/306608406)
 * Nick Torre [Welcome to Astroworld](https://vimeo.com/306903437?ref=em-share)
