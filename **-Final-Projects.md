@@ -17,3 +17,4 @@
 * Catherine Karathanasis [Final Project](https://vimeo.com/307112295)
 * Christina Veeria [Final Project](https://youtu.be/0viA-4v-26Y)
 * Gabriel [Final](https://vimeo.com/306954424)
+* Nate [Final](https://vimeo.com/307126250)
