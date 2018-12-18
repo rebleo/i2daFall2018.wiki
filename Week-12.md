@@ -29,3 +29,4 @@ Week 12 - November 27
 - Marilyn [Animatic](https://vimeo.com/304436451)
 - nate [Animatic](https://vimeo.com/304422865)
 - Caridad [Animatic](https://vimeo.com/304451676)
+- Tamille Gerson [Animatic](https://vimeo.com/307124059)
