@@ -15,4 +15,3 @@
 * Caridad Cano [Final Project](https://youtu.be/HzTNf_5o8ts)
 * Gregory Karathanasis [Final Project](https://vimeo.com/307064633)
 * Christina Veeria [Final Project](https://youtu.be/0viA-4v-26Y)
-Gabriel [Final](https://vimeo.com/306954424)
